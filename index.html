@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Guess the number</title>
+</head>
+
+<body>
+    <div class="heading">
+        <h1>Guess the Number</h1>
+    </div>
+    <div class="main-container">
+        <div class="container" id="container-id">
+            <div class="main">
+                <div class="para">
+                    <div class="para-1">
+                        <p>I'm thinking of a number between 0 and 100. Can you guess it?</p>
+                    </div>
+                    <div class="para-2">
+                        <p id="guess-remain">You have guesses 10 remaining.</p>
+                    </div>
+                </div>
+                <div class="inner-container">
+                    <div>
+                        <h4 class="your-guess">Your guess (0-100):</h4>
+                        <input class="user-input" id="input" type="number" placeholder="Enter a number" min="0" max="100">
+                        <p class="between">Enter a number between 0 and 100</p>
+                    </div>
+                    <div class="button">
+                        <button class="submit" id="submit-btn">Submit Guess</button>
+                        <button class="new-game" id="new-game-btn">New Game</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
